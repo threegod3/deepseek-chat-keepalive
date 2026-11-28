@@ -1,0 +1,9 @@
+# 本地测试产物与私有数据（绝不入库）
+browser-profile/
+refs/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

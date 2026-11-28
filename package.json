@@ -1,0 +1,13 @@
+{
+  "name": "deepseek-chat-keepalive",
+  "version": "2.2.0",
+  "private": true,
+  "description": "Tampermonkey userscript that keeps DeepSeek web conversations from expiring after 7 days of inactivity",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node --check dist/deepseek-keepalive.user.js",
+    "release": "node build.js && node --check dist/deepseek-keepalive.user.js"
+  },
+  "license": "MIT",
+  "author": "YG"
+}

@@ -1,0 +1,21 @@
+name: build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build userscript
+        run: node build.js
+      - name: Syntax check
+        run: node --check dist/deepseek-keepalive.user.js
+      - name: dist is committed and up to date
+        run: git diff --exit-code -- dist
